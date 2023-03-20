@@ -1,2 +1,2 @@
 Ik heb eerst een [YouTube](Link naar de tutorial) video gekeken over ...
-Lees hier wat ik daarvan heb geleerd.
+Lees [hier](https://github.com/Maaike0904/we-love-web/wiki/Youtube-tutorial-%F0%9F%A4%9F%F0%9F%8F%BC) wat ik daarvan heb geleerd.

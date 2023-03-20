@@ -57,10 +57,11 @@ Wat lijkt me lastig? ❓
 
 ***
 
+### Leervraag
 Mijn **leervraag** vanuit sprint 8: _"Ik wil mezelf meer verdiepen in de bouwfase. Ik wil stap voor stap weten wat ik aan het doen ben, zodat ik niet verdwaald raak binnen mijn eigen codes. Dit geld voor Node en Javascript-clientside en -serverside."_
 
-Hoe ga ik dit aanpakken deze sprint?
-
+### Hoe ga ik dit aanpakken deze sprint?
+<br> Ik ga mijzelf verdiepen door middel van YouTube filmpjes kijken voor ik begin binnen de bouwfase. Tijdens het bouwen ga ik gelijk naar studenten of docenten als ik een stukje code niet begrijp. Ook voeg ik comments toe en witregels tussen mijn codes zodat ik meer overzicht heb. Daarnaast wil ik zo veel mogelijk code opdelen in aparte pagina's zodat ik ook meer overzicht heb.
 
 
 

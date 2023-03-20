@@ -11,7 +11,7 @@ We gaan tijdens de analysefase wireflow- en breakdown schetsen maken.
 ## Bouwen
 > "Je gaat een server-side website bouwen met Node/Express/EJS gebaseerd op een REST API met JSON. Installeer de Node ontwikkelomgeving en installeer de packages die je nodig hebt. Maak de files en folders aan die je nodig hebt op de Node server."
 
-Tijdens de bouwfase gaan we de ontwikkelomgeving inrichten en we gaan bezig met progressive enhancement. 
+Tijdens de bouwfase gaan we de ontwikkelomgeving inrichten (`npm init`, `npm install express ejs dotenv` en npm install`) en we gaan bezig met progressive enhancement. 
 
 ## Integreren
 > "In de integratiefase voer je de aanpassingen door zodat iedereen ze kan zien."
@@ -31,8 +31,20 @@ De **leertaak** voor aankomende sprint is: _"Ontwerp en maak voor een opdrachtge
 
 Het **doel** van de opdracht is: _Je leert hoe je een interactieve functionalteit kan ontwerpen en maken met behulp van Progressive Enhancement zodat het voor iedereen toegankelijk is._
 
+***
 
+Wat komt me bekend voor? ✅ 
+* User story kiezen (Dezelfde als in sprint 8)
+* Wireflow schetsen maken
+* Breakdown schetsen maken
+* 
 
+Wat komt me nog **niet** bekend voor? ❌ 
+* Progressive enhancement
+
+Wat lijkt me lastig? ❓ 
+* Met schetsen je functionaliteit in 3 lagen opbouwen, dus meerdere keren schetsen.
+* Progressive enhancement -> Er voor zorgen dat je website het altijd doet.
 
 
 

@@ -1,3 +1,4 @@
+# 20-03-2023
 Ik ga eerst kijken naar wat er in elke fase van DLC van me wordt verwacht.
 
 ## Analyseren
@@ -11,7 +12,7 @@ We gaan tijdens de analysefase wireflow- en breakdown schetsen maken.
 ## Bouwen
 > "Je gaat een server-side website bouwen met Node/Express/EJS gebaseerd op een REST API met JSON. Installeer de Node ontwikkelomgeving en installeer de packages die je nodig hebt. Maak de files en folders aan die je nodig hebt op de Node server."
 
-Tijdens de bouwfase gaan we de ontwikkelomgeving inrichten (`npm init`, `npm install express ejs dotenv` en npm install`) en we gaan bezig met progressive enhancement. 
+Tijdens de bouwfase gaan we de ontwikkelomgeving inrichten (`npm init`, `npm install express ejs dotenv` en `npm install`) en we gaan bezig met progressive enhancement. 
 
 ## Integreren
 > "In de integratiefase voer je de aanpassingen door zodat iedereen ze kan zien."
@@ -31,20 +32,35 @@ De **leertaak** voor aankomende sprint is: _"Ontwerp en maak voor een opdrachtge
 
 Het **doel** van de opdracht is: _Je leert hoe je een interactieve functionalteit kan ontwerpen en maken met behulp van Progressive Enhancement zodat het voor iedereen toegankelijk is._
 
+We hebben 3 weken voor het uitvoeren van deze leertaak.
+* In **week 1** gaan we het volgende behandelen: Sprintplanning, workshop over toegankelijk webformulieren, Workshop UI states formulieren en een code/design-review.
+* In **week 2** gaan we het volgende behandelen: Workshop Progressive Enhancement, Workshop over browsers en Feature detection, Code/Design-review en een We ❤️ Web met Peter-Paul Koch.
+* In **week 3** gaan we het volgende behandelen: Workshop State, Flow en Feedback, WRAP-UP van de sprint en een Sprint review met de opdrachtgever & Retrospect leertaak sprint 9.
+
 ***
 
 Wat komt me bekend voor? ✅ 
 * User story kiezen (Dezelfde als in sprint 8)
 * Wireflow schetsen maken
 * Breakdown schetsen maken
-* 
+* Website online zetten via Cyclic
 
 Wat komt me nog **niet** bekend voor? ❌ 
 * Progressive enhancement
+* [caniuse.com](https://caniuse.com/), [html5test.com](https://html5test.com/), [css3test.com](http://css3test.com/) en [kangax.github.io/compat-table/es6/](https://kangax.github.io/compat-table/es6/) gebruiken om de code te testen en te achterhalen welke technieken browsers ondersteunen.
 
 Wat lijkt me lastig? ❓ 
 * Met schetsen je functionaliteit in 3 lagen opbouwen, dus meerdere keren schetsen.
 * Progressive enhancement -> Er voor zorgen dat je website het altijd doet.
+* Ontwikkelomgeving inrichten.
+* Website testen. (Ik denk dat daar veel tijd in gaat zitten, en uitdagingen dat alles het goed doet)
+
+***
+
+Mijn **leervraag** vanuit sprint 8: _"Ik wil mezelf meer verdiepen in de bouwfase. Ik wil stap voor stap weten wat ik aan het doen ben, zodat ik niet verdwaald raak binnen mijn eigen codes. Dit geld voor Node en Javascript-clientside en -serverside."_
+
+Hoe ga ik dit aanpakken deze sprint?
+
 
 
 

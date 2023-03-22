@@ -9,3 +9,6 @@ Ik heb na de les van Suus voor mezelf de keuze gemaakt om alles weer opnieuw op 
 
 In mijn index.js - serverside heb ik eerst alle app naar server omgeschreven:
 https://github.com/Maaike0904/the-web-is-for-everyone-interactive-functionality/blob/1ae0b8a2d5b381058fb9ee6fdd3501901a8b1df4/index.js#L10
+
+De port heb ik op 4000 gezet, omdat ik op 8000 mijn vorige sprint heb gezet (server-side-rendering)
+https://github.com/Maaike0904/the-web-is-for-everyone-interactive-functionality/blob/1ae0b8a2d5b381058fb9ee6fdd3501901a8b1df4/index.js#L39

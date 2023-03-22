@@ -1,2 +1,5 @@
 Ik heb eerst een [YouTube](Link naar de tutorial) video gekeken over ...
 <br>Lees [hier](https://github.com/Maaike0904/we-love-web/wiki/Youtube-tutorial-%F0%9F%A4%9F%F0%9F%8F%BC) wat ik daarvan heb geleerd.
+
+Maandag heb ik de codes van Justus geimplementeerd en samengevoegd met mijn eigen codes. Hierdoor kreeg ik de volgende error:
+<img width="1056" alt="Scherm­afbeelding 2023-03-22 om 10 57 37" src="https://user-images.githubusercontent.com/112861144/226869167-a0d47c1f-41d0-4b20-9c9c-a0679ee6c883.png">

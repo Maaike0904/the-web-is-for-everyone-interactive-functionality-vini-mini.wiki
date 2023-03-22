@@ -4,7 +4,7 @@ Ik heb eerst een [YouTube](Link naar de tutorial) video gekeken over ...
 Maandag heb ik de codes van Justus geïmplementeerd en samengevoegd met mijn eigen codes. Hierdoor kreeg ik de volgende error:
 <img width="1056" alt="Scherm­afbeelding 2023-03-22 om 10 57 37" src="https://user-images.githubusercontent.com/112861144/226869167-a0d47c1f-41d0-4b20-9c9c-a0679ee6c883.png">
 
-Ik kreeg alle bestanden niet op orde, dus ik heb het voor de maandag gelaten en gewacht tot ik woensdag op school hulp kon vragen.
+Ik kreeg alle bestanden niet op orde omdat ik teveel moest verdanderen. Hierdoor verloor ik het overzicht. Ik heb het voor de maandag gelaten en gewacht tot ik woensdag op school hulp kon vragen.
 Ik heb na de les van Suus voor mezelf de keuze gemaakt om alles weer opnieuw op te zetten, en eerst te beginnen met het invulformulier goed op te zetten met html.
 
 In mijn index.js - serverside heb ik eerst alle app naar server omgeschreven:

@@ -6,3 +6,6 @@ Maandag heb ik de codes van Justus geïmplementeerd en samengevoegd met mijn eig
 
 Ik kreeg alle bestanden niet op orde, dus ik heb het voor de maandag gelaten en gewacht tot ik woensdag op school hulp kon vragen.
 Ik heb na de les van Suus voor mezelf de keuze gemaakt om alles weer opnieuw op te zetten, en eerst te beginnen met het invulformulier goed op te zetten met html.
+
+In mijn index.js - serverside heb ik eerst alle app naar server omgeschreven:
+https://github.com/Maaike0904/the-web-is-for-everyone-interactive-functionality/blob/1ae0b8a2d5b381058fb9ee6fdd3501901a8b1df4/index.js#L10

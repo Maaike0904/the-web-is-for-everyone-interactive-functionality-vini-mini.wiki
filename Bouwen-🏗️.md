@@ -20,7 +20,7 @@ https://github.com/Maaike0904/the-web-is-for-everyone-interactive-functionality/
 In het dagboek gedeelte kun je zelf een notitie plaatsen met wat je is opgevallen, op welke dag dat was, en je kunt nog een foto toevoegen van bijvoorbeeld een allergische reactie. Bekijk [hier](https://github.com/Maaike0904/the-web-is-for-everyone-interactive-functionality-vini-mini/blob/1ac142c9e7643416d3edd534dfb463eebd6c9f12/views/index.ejs#L88-L111) mijn code. Ik wilde eerst geen fieldset gebruiken, omdat het maar een klein formulier is. Tijdens het bouwen kwam ik erachter dat het misschien toch wel handig is om de invoervelden onder elkaar te krijgen. Alles staat binnen een form en is opgebouwd uit een fieldset, label en een input(-type). 
 
 Zo ziet de interface eruit:
-<img width="413" alt="Scherm­afbeelding 2023-03-27 om 11 42 06" src="https://user-images.githubusercontent.com/112861144/227904874-8c769c18-e87d-4a00-adbf-68652e4ff92c.png">
+<br><img width="413" alt="Scherm­afbeelding 2023-03-27 om 11 42 06" src="https://user-images.githubusercontent.com/112861144/227904874-8c769c18-e87d-4a00-adbf-68652e4ff92c.png">
 
 ***
 

@@ -1,0 +1,9 @@
+Ik heb tussendoor op woensdag 29 maart gekeken of mijn site er op alle devices hetzelfde uitziet
+### Safari
+<img width="1436" alt="Scherm­afbeelding 2023-03-29 om 15 32 38" src="https://user-images.githubusercontent.com/112861144/228554889-ac2897f9-0d32-4159-a95e-f1c5590023a9.png">
+
+### Google Chrome
+<img width="1423" alt="Scherm­afbeelding 2023-03-29 om 15 32 54" src="https://user-images.githubusercontent.com/112861144/228554967-d1b43701-02c3-4d35-bd66-da506d22d4af.png">
+
+### Firefox
+<img width="1435" alt="Scherm­afbeelding 2023-03-29 om 15 33 21" src="https://user-images.githubusercontent.com/112861144/228555020-9a98a3e5-375a-418d-afd7-834eb7fa6f26.png">

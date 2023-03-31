@@ -10,5 +10,5 @@ Ik heb tussendoor op woensdag 29 maart gekeken of mijn site er op alle browsers 
 <img width="1435" alt="Scherm­afbeelding 2023-03-29 om 15 33 21" src="https://user-images.githubusercontent.com/112861144/228555020-9a98a3e5-375a-418d-afd7-834eb7fa6f26.png">
 
 ### 31-03-2023
-* Ik heb [issues](https://github.com/Marwaxhello/server-side-rendering-server-side-website/issues) ingeschoten bij Marwa op de server-side opdracht. Hier wilde ze graag feedback op.
+* Ik heb 8 [issues](https://github.com/Marwaxhello/server-side-rendering-server-side-website/issues) ingeschoten bij Marwa op de server-side opdracht. Hier wilde ze graag feedback op.
 * Ik heb ook 9 [issues](https://github.com/Nazneen05x/the-web-is-for-everyone-interactive-functionality/issues) ingeschoten bij Nazneen op The web is for everyone opdracht. 

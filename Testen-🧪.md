@@ -30,4 +30,4 @@ _**Conclusie:**_
 * Vakken staan niet goed in het midden
 * Dagboek invoervelden herinnering en datum zijn grijs
 * Zondag valt weg in de agenda
-<br>Dit heb ik opnieuw opgenomen in mijn [issues](https://github.com/Maaike0904/the-web-is-for-everyone-interactive-functionality-vini-mini/issues). Dit is ook terug te vinden in mijn projectboard.
+<br>Dit heb ik opnieuw opgenomen in mijn [issues](https://github.com/Maaike0904/the-web-is-for-everyone-interactive-functionality-vini-mini/issues). Dit is ook terug te vinden in mijn [projectboard](https://github.com/users/Maaike0904/projects/1/views/1?layout=board). Hier kun je precies zien wat je nog moet doen, waar je mee bezig bent, en wat je allemaal al hebt gedaan.

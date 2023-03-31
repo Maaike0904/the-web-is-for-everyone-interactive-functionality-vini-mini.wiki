@@ -7,7 +7,7 @@
 ## Definitions of done:
 Deze opdracht is done als:
 
-<input> Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML
+<input type="checkbox"> Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML
  Jouw gebruikers kunnen iets achterlaten op jouw website (user generated content)
  Je website is online gepubliceerd
  Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki

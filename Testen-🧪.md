@@ -24,7 +24,7 @@ Nazneen heeft op de ipad getest, en daarna heb ik het opgelost. Bekijk dat in [d
 ### Mobiele test
 Ik heb het zelf nog op de mobiel getest
 ![WhatsApp Image 2023-03-31 at 15 05 03](https://user-images.githubusercontent.com/112861144/229128100-4fba1083-03da-478e-8f48-cdf14be91e49.jpeg)
-_**Conclusie: **_
+_**Conclusie:**_
 * Filter button staat niet goed, je kunt er wel goed op klikken. 
 * Je kunt horizontaal scrollen. 
 * Vakken staan niet goed in het midden

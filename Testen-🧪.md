@@ -30,3 +30,4 @@ _**Conclusie:**_
 * Vakken staan niet goed in het midden
 * Dagboek invoervelden herinnering en datum zijn grijs
 * Zondag valt weg in de agenda
+<br>Dit heb ik opnieuw opgenomen in mijn issues.

@@ -31,3 +31,22 @@ _**Conclusie:**_
 * Dagboek invoervelden herinnering en datum zijn grijs
 * Zondag valt weg in de agenda
 <br>Dit heb ik opnieuw opgenomen in mijn [issues](https://github.com/Maaike0904/the-web-is-for-everyone-interactive-functionality-vini-mini/issues). Dit is ook terug te vinden in mijn [projectboard](https://github.com/users/Maaike0904/projects/1/views/1?layout=board). Hier kun je precies zien wat je nog moet doen, waar je mee bezig bent, en wat je allemaal al hebt gedaan.
+
+## Sprint review]
+We hebben de opdrachtgever via teams gesproken en feedback ontvangen.
+<br><img width="1429" alt="Scherm­afbeelding 2023-04-06 om 10 48 11" src="https://user-images.githubusercontent.com/112861144/230337239-17d2fff0-1a7f-452e-8aea-016e340f368d.png">
+<br>
+De feedback die ik heb ontvangen is:
+* Agenda en notities kunnen koppelen aan google agenda's
+* Agenda/kalender item kunnen verplaatsen naar een andere dag
+* Schema kunnen uitprinten eventueel
+* Het moet duidelijk zijn naar welke pagina je kijkt, van welk allergeen is dit?
+* Doorstrepen checklist item en ook gelijk in de kalender
+* Bij een allergische reactie foto kunnen toevoegen
+* Vraag of hulplijn kunnen inschakelen bij allergische reactie
+* Alle allergenen samenvoegen in 1 beeld (landingspagina) in de kalender met bijvoorbeeld iconen erin. Als je daarop klikt bijvoorbeeld naar detailpagina of uitklapmenu. Ook via filtersysteem door kunnen naar detailpagina.
+* Recepten in kalender of op sam's account-pagina?
+* Producten die je gebruikt of hebt gekocht verwerken
+
+Daar heb ik even snel een schets bij gemaakt, zodat ik mijn eerste ingeving niet meer vergeet.
+![WhatsApp Image 2023-04-06 at 11 25 58](https://user-images.githubusercontent.com/112861144/230338043-536c3b1c-37b8-40c1-9bc9-0094be83aac1.jpeg)

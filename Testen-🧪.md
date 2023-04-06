@@ -13,6 +13,9 @@ Ik heb tussendoor op woensdag 29 maart gekeken of mijn site er op alle browsers 
 * Ik heb 8 [issues](https://github.com/Marwaxhello/server-side-rendering-server-side-website/issues) ingeschoten bij Marwa op de server-side opdracht. Hier wilde ze graag feedback op.
 * Ik heb ook 9 [issues](https://github.com/Nazneen05x/the-web-is-for-everyone-interactive-functionality/issues) ingeschoten bij Nazneen op The web is for everyone opdracht. 
 
+
+
+### iPad test
 Nazneen heeft op de ipad getest, en daarna heb ik het opgelost. Bekijk dat in [deze issue](https://github.com/Maaike0904/the-web-is-for-everyone-interactive-functionality-vini-mini/issues/11).
 * Before
 <br>![nazneen-ipad-review](https://user-images.githubusercontent.com/112861144/229128422-c77396a3-dd78-4ed8-932f-560465e4815f.jpeg)

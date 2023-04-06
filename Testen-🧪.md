@@ -32,7 +32,7 @@ _**Conclusie:**_
 * Zondag valt weg in de agenda
 <br>Dit heb ik opnieuw opgenomen in mijn [issues](https://github.com/Maaike0904/the-web-is-for-everyone-interactive-functionality-vini-mini/issues). Dit is ook terug te vinden in mijn [projectboard](https://github.com/users/Maaike0904/projects/1/views/1?layout=board). Hier kun je precies zien wat je nog moet doen, waar je mee bezig bent, en wat je allemaal al hebt gedaan.
 
-## Sprint review]
+## Sprint review
 We hebben de opdrachtgever via teams gesproken en feedback ontvangen.
 <br><img width="1429" alt="Scherm­afbeelding 2023-04-06 om 10 48 11" src="https://user-images.githubusercontent.com/112861144/230337239-17d2fff0-1a7f-452e-8aea-016e340f368d.png">
 <br>
